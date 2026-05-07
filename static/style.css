@@ -1,0 +1,11 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+#chatbox {
+    border: 1px solid black;
+    height: 300px;
+    overflow-y: scroll;
+    margin: 20px;
+    padding: 10px;
+}

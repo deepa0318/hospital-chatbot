@@ -1,0 +1,12 @@
+{
+  "doctors": [
+    {"name": "Dr. Kumar", "department": "Cardiology", "time": "10 AM - 2 PM"},
+    {"name": "Dr. Priya", "department": "Dermatology", "time": "2 PM - 6 PM"},
+    {"name": "Dr. Ravi", "department": "Neurology", "time": "11 AM - 3 PM"}
+  ],
+  "faq": {
+    "fees": "Consultation fee is Rs.300",
+    "timing": "Hospital is open from 9 AM to 8 PM",
+    "emergency": "Call 108 for emergency services"
+  }
+}

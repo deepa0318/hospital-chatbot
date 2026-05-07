@@ -1,0 +1,8 @@
+{
+  "intents": [
+    {"tag": "greeting", "patterns": ["hi", "hello"], "response": "Hello! Welcome to our hospital."},
+    {"tag": "appointment", "patterns": ["book appointment"], "response": "Please tell me the department."},
+    {"tag": "fees", "patterns": ["fees", "cost"], "response": "Consultation fee is Rs.300"},
+    {"tag": "goodbye", "patterns": ["bye"], "response": "Take care! Stay healthy."}
+  ]
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Hospital Chatbot 🏥</h2>
+    <div id="chatbox"></div>
+    <input type="text" id="userInput" placeholder="Type message...">
+    <button onclick="sendMessage()">Send</button>
+
+    <script>
+        function sendMessage() {
+            let input = document.getElementById("userInput").value;
+            fetch("/get", {
+                method: "POST",
+                body: new URLSearchParams({"msg": input})
+            })
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("chatbox").innerHTML += 
+                "<p><b>You:</b> " + input + "</p>" +
+                "<p><b>Bot:</b> " + data + "</p>";
+            });
+        }
+    </script>
+</body>
+</html>
